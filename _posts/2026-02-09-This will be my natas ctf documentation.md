@@ -1,4 +1,3 @@
-<img width="1098" height="471" alt="image" src="https://github.com/user-attachments/assets/a20fbe6a-569a-4bc7-8175-c882110d6275" />hello!!!<br>
 let's do a ctf together<br>
 ## Table of contents
 - [Level 0](#level-0)
