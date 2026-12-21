@@ -27,6 +27,7 @@ let's do a ctf together<br>
 - [Level 24](#level-24)
 - [Level 25](#level-25)
 - [Level 26](#level-26)
+- [Level 27](#level-27)
 
 ### Level 0:<br>{: #level-0 }
 "we are all starting somewhere"<br>
@@ -630,9 +631,9 @@ webshell :)<br>
         <img width="1050" height="210" alt="image" src="https://github.com/user-attachments/assets/3ab80d9b-380a-4671-b79c-c38e71a753fe" /><br>
 </details>
 now we have webshell:<br>
-<img width="843" height="548" alt="image" src="https://github.com/user-attachments/assets/ad37a90f-e3bb-467d-86ba-b6da752c1bac" /><br>
+<img width="878" height="305" alt="image" src="https://github.com/user-attachments/assets/64922b7e-ba51-4835-9c83-0b98fce8d220" />
 let's run: "cat /etc/natas_webpass/natas27"<br>
-<img width="1038" height="537" alt="image" src="https://github.com/user-attachments/assets/1768a292-ef22-40d6-940f-05b6ade98897" /><br>
+<img width="1050" height="300" alt="image" src="https://github.com/user-attachments/assets/17e096fb-d172-41c6-8468-adf8fdfd10dc" />
 ### Level 27:<br>{: #level-27 }
 "I aint reading all that"<br>
 username: natas27<br>
