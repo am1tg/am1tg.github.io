@@ -631,9 +631,9 @@ webshell :)<br>
         <img width="1050" height="210" alt="image" src="https://github.com/user-attachments/assets/3ab80d9b-380a-4671-b79c-c38e71a753fe" /><br>
 </details>
 now we have webshell:<br>
-<img width="878" height="305" alt="image" src="https://github.com/user-attachments/assets/64922b7e-ba51-4835-9c83-0b98fce8d220" />
+<img width="878" height="305" alt="image" src="https://github.com/user-attachments/assets/64922b7e-ba51-4835-9c83-0b98fce8d220" /><br>
 let's run: "cat /etc/natas_webpass/natas27"<br>
-<img width="1050" height="300" alt="image" src="https://github.com/user-attachments/assets/17e096fb-d172-41c6-8468-adf8fdfd10dc" />
+<img width="1050" height="300" alt="image" src="https://github.com/user-attachments/assets/17e096fb-d172-41c6-8468-adf8fdfd10dc" /><br>
 ### Level 27:<br>{: #level-27 }
 "I aint reading all that"<br>
 username: natas27<br>
