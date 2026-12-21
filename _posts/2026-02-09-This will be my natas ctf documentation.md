@@ -633,15 +633,15 @@ now we have webshell:<br>
 <img width="843" height="548" alt="image" src="https://github.com/user-attachments/assets/ad37a90f-e3bb-467d-86ba-b6da752c1bac" /><br>
 let's run: "cat /etc/natas_webpass/natas27"<br>
 <img width="1038" height="537" alt="image" src="https://github.com/user-attachments/assets/1768a292-ef22-40d6-940f-05b6ade98897" /><br>
-### Level 27:<br>{: #level-25 }
+### Level 27:<br>{: #level-27 }
 "I aint reading all that"<br>
 username: natas27<br>
 password: mj2mBEPWycXTTg5BXYT7UPXgXHx5hjvV<br>
-<img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/d92804a0-95ee-42ee-b41e-d1f28de57852" />
+<img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/3e22d101-6a2d-4ef9-9352-3413ab51df62" />
 <details>
   <summary>source code</summary><br>
-        <img width="610" height="741" alt="image" src="https://github.com/user-attachments/assets/5d067f1b-0aa3-4411-8bc3-b935ad18d348" />
-        <img width="617" height="279" alt="image" src="https://github.com/user-attachments/assets/95ca73fa-5434-4683-8719-1b81973d7f8a" />
+        <img width="1007" height="928" alt="image" src="https://github.com/user-attachments/assets/dc28f2ae-d2c1-4c9b-b8e4-34f01dc05007" />
+        <img width="1006" height="914" alt="image" src="https://github.com/user-attachments/assets/e8165116-f52d-44e7-ad23-bfc22ab3a532" />
 </details>
 
 
