@@ -1,4 +1,4 @@
-hello!!!<br>
+<img width="1098" height="471" alt="image" src="https://github.com/user-attachments/assets/a20fbe6a-569a-4bc7-8175-c882110d6275" />hello!!!<br>
 let's do a ctf together<br>
 ## Table of contents
 - [Level 0](#level-0)
@@ -602,6 +602,50 @@ this lines are stored in the cookie "drawing" as base64 and serialized and every
   <pre><code>drawing = YToxOTp7aTowO2E6NDp7czoyOiJ4MSI7czoyOiIyNSI7czoyOiJ5MSI7czoyOiI1MCI7czoyOiJ4MiI7czoyOiIyNSI7czoyOiJ5MiI7czozOiIxNTAiO31pOjE7YTo0OntzOjI6IngxIjtzOjI6IjI1IjtzOjI6InkxIjtzOjM6IjEwMCI7czoyOiJ4MiI7czoyOiI2NSI7czoyOiJ5MiI7czozOiIxMDAiO31pOjI7YTo0OntzOjI6IngxIjtzOjI6IjY1IjtzOjI6InkxIjtzOjI6IjUwIjtzOjI6IngyIjtzOjI6IjY1IjtzOjI6InkyIjtzOjM6IjE1MCI7fWk6MzthOjQ6e3M6MjoieDEiO3M6MzoiMTAwIjtzOjI6InkxIjtzOjM6IjE1MCI7czoyOiJ4MiI7czozOiIxNDAiO3M6MjoieTIiO3M6MzoiMTUwIjt9aTo0O2E6NDp7czoyOiJ4MSI7czozOiIxMDAiO3M6MjoieTEiO3M6MzoiMTAwIjtzOjI6IngyIjtzOjM6IjE0MCI7czoyOiJ5MiI7czozOiIxMDAiO31pOjU7YTo0OntzOjI6IngxIjtzOjM6IjEwMCI7czoyOiJ5MSI7czoyOiI1MCI7czoyOiJ4MiI7czozOiIxNDAiO3M6MjoieTIiO3M6MjoiNTAiO31pOjY7YTo0OntzOjI6IngxIjtzOjM6IjEwMCI7czoyOiJ5MSI7czoyOiI1MCI7czoyOiJ4MiI7czozOiIxMDAiO3M6MjoieTIiO3M6MzoiMTUwIjt9aTo3O2E6NDp7czoyOiJ4MSI7czozOiIxNzUiO3M6MjoieTEiO3M6MjoiNTAiO3M6MjoieDIiO3M6MzoiMTc1IjtzOjI6InkyIjtzOjM6IjE1MCI7fWk6ODthOjQ6e3M6MjoieDEiO3M6MzoiMjUwIjtzOjI6InkxIjtzOjI6IjUwIjtzOjI6IngyIjtzOjM6IjI1MCI7czoyOiJ5MiI7czozOiIxNTAiO31pOjk7YTo0OntzOjI6IngxIjtzOjM6IjI1MCI7czoyOiJ5MSI7czozOiIxNTAiO3M6MjoieDIiO3M6MzoiMjkwIjtzOjI6InkyIjtzOjM6IjE1MCI7fWk6MTA7YTo0OntzOjI6IngxIjtzOjM6IjE3NSI7czoyOiJ5MSI7czozOiIxNTAiO3M6MjoieDIiO3M6MzoiMjE1IjtzOjI6InkyIjtzOjM6IjE1MCI7fWk6MTE7YTo0OntzOjI6IngxIjtzOjM6IjMzMCI7czoyOiJ5MSI7czozOiIxNTAiO3M6MjoieDIiO3M6MzoiMzU1IjtzOjI6InkyIjtzOjM6IjE1MCI7fWk6MTI7YTo0OntzOjI6IngxIjtzOjM6IjMzMCI7czoyOiJ5MSI7czoyOiI1MCI7czoyOiJ4MiI7czozOiIzNTUiO3M6MjoieTIiO3M6MjoiNTAiO31pOjEzO2E6NDp7czoyOiJ4MSI7czozOiIzMzAiO3M6MjoieTEiO3M6MjoiNTAiO3M6MjoieDIiO3M6MzoiMzIwIjtzOjI6InkyIjtzOjI6Ijc1Ijt9aToxNDthOjQ6e3M6MjoieDEiO3M6MzoiMzMwIjtzOjI6InkxIjtzOjM6IjE1MCI7czoyOiJ4MiI7czozOiIzMjAiO3M6MjoieTIiO3M6MzoiMTI1Ijt9aToxNTthOjQ6e3M6MjoieDEiO3M6MzoiMzIwIjtzOjI6InkxIjtzOjI6Ijc1IjtzOjI6IngyIjtzOjM6IjMyMCI7czoyOiJ5MiI7czozOiIxMjUiO31pOjE2O2E6NDp7czoyOiJ4MSI7czozOiIzNTUiO3M6MjoieTEiO3M6MjoiNTAiO3M6MjoieDIiO3M6MzoiMzY1IjtzOjI6InkyIjtzOjI6Ijc1Ijt9aToxNzthOjQ6e3M6MjoieDEiO3M6MzoiMzU1IjtzOjI6InkxIjtzOjM6IjE1MCI7czoyOiJ4MiI7czozOiIzNjUiO3M6MjoieTIiO3M6MzoiMTI1Ijt9aToxODthOjQ6e3M6MjoieDEiO3M6MzoiMzY1IjtzOjI6InkxIjtzOjM6IjEyNSI7czoyOiJ4MiI7czozOiIzNjUiO3M6MjoieTIiO3M6MjoiNzUiO319
 </code></pre>
 </details>
+ok lets solve this level:<br>
+the only thing I thought might be helpfull in the source code is this:<br>
+<img width="448" height="461" alt="image" src="https://github.com/user-attachments/assets/6cc3066a-e6a1-41f9-b8e5-4aefeafbc318" /><br>
+but nothing calls this class in the source code so I can't use it, or can I?<br>
+I found this site: <https://www.sonarsource.com/blog/php-object-injection><br>
+it says that using unserialize() could be unprotected because an attacker can use it to call functions using crafted payloads.<br>
+This is called "object injection"<br>
+We can see that our source code does use unserialize() so we are going to try object injection right now<br>
+I build this recreation of the Logger class in a sandbox so i can print the serialized object i will be needed to paste as the cookie in our requests<br>
+<img width="1050" height="570" alt="image" src="https://github.com/user-attachments/assets/34096b6c-6e6c-495f-ae9f-1c6d20b08b93" /><br>
+* important to notice that this need to work thanks to the _destruct() in the Logger class because it runs every time the class is called<br>
+now all we need to do is to run the code:<br>
+<img width="1050" height="125" alt="image" src="https://github.com/user-attachments/assets/00e6f273-6483-488c-83a8-a3eee84e2458" /><br>
+paste the serialized value in the drawing cookie<br>
+* we need to pay attention that we take the based64 value and that it is an array so we won't have problems in the storeData() function<br>
+<img width="1050" height="200" alt="image" src="https://github.com/user-attachments/assets/399ffa69-c164-43c8-85f5-b3da45d812c1" /><br>
+then ask for the file we created:<br>
+<img width="617" height="89" alt="image" src="https://github.com/user-attachments/assets/c8281b8a-92b2-4770-80f2-c05759669698" /><br>
+now let's put in "exitMsg" something more usefull:<br>
+<img width="666" height="358" alt="image" src="https://github.com/user-attachments/assets/f9cb1cb4-da12-46ae-9256-cd683ba9faea" /><br>
+webshell :)<br>
+<details>
+  <summary>I did the steps from earlier</summary><br>
+        ran the code:<br>
+        <img width="1050" height="585" alt="image" src="https://github.com/user-attachments/assets/875e2f44-a4da-434e-a961-5fb706750ead" /><br>
+        and put it as the cookie<br>
+        <img width="1050" height="210" alt="image" src="https://github.com/user-attachments/assets/3ab80d9b-380a-4671-b79c-c38e71a753fe" /><br>
+</details>
+now we have webshell:<br>
+<img width="843" height="548" alt="image" src="https://github.com/user-attachments/assets/ad37a90f-e3bb-467d-86ba-b6da752c1bac" /><br>
+let's run: "cat /etc/natas_webpass/natas27"<br>
+<img width="1038" height="537" alt="image" src="https://github.com/user-attachments/assets/1768a292-ef22-40d6-940f-05b6ade98897" /><br>
+### Level 27:<br>{: #level-25 }
+"I aint reading all that"<br>
+username: natas27<br>
+password: mj2mBEPWycXTTg5BXYT7UPXgXHx5hjvV<br>
+<img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/d92804a0-95ee-42ee-b41e-d1f28de57852" />
+<details>
+  <summary>source code</summary><br>
+        <img width="610" height="741" alt="image" src="https://github.com/user-attachments/assets/5d067f1b-0aa3-4411-8bc3-b935ad18d348" />
+        <img width="617" height="279" alt="image" src="https://github.com/user-attachments/assets/95ca73fa-5434-4683-8719-1b81973d7f8a" />
+</details>
+
+
 
 
 
