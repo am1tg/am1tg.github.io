@@ -211,7 +211,7 @@ So we get this:<br>
 <img width="652" height="270" alt="image" src="https://github.com/user-attachments/assets/c3e2aa91-4601-4ae3-a4ed-a87023a41c19" /><br>
 We should have a cookie party<br>
 ### Level 12:<br>{: #level-12 }
-"Welcome to the jungle"<br>
+"Don't stop me now"<br>
 username: natas12<br>
 password: EAGkE8uzFTxeoTT2mMst9Xy7PX6guEng<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/6be2a730-37f4-44ff-a362-f96fdca20316" /><br>
@@ -278,7 +278,7 @@ again I will use: `grep -r -E '\b[0-9a-zA-Z]{32}\b' /etc`<br>
 and we found it!<br>
 <img width="432" height="45" alt="image" src="https://github.com/user-attachments/assets/e3b68734-ae83-404c-867b-53ba061e9d9e" /><br>
 ### Level 14:<br>{: #level-14 }
-"Surf the web"<br>
+"Who lives in a pineapple under the sea?"<br>
 username: natas14<br>
 password: A0xXu2x9FW8rb8OSQ4ei6n5VBbLUz8h8<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/d958d829-850e-4387-832a-53adbb9f5857" /><br>
@@ -293,7 +293,7 @@ this shuold do the job...<br>
 <img width="640" height="188" alt="image" src="https://github.com/user-attachments/assets/01b3f083-55de-4fbf-ac74-80071adc1870" /><br>
 nice!<br>
 ### Level 15:<br>{: #level-15 }
-"Surf the web"<br>
+"See you later alligator!"<br>
 username: natas15<br>
 password: GB6USCJYJjwLyYhZUNkE1NwDueiTow6g<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/aaf341f5-b215-42bb-80c5-3a8661180ed3" /><br>
@@ -320,7 +320,7 @@ so now i can use this script:<br>
 and get the password!<br>
 <img width="286" height="48" alt="image" src="https://github.com/user-attachments/assets/ea4c945e-315f-49ad-a35a-6ccbe16c0306" /><br>
 ### Level 16:<br>{: #level-16 }
-"Surf the web"<br>
+"Feel the magic in the air"<br>
 username: natas16<br>
 password: Xm6XEeRN3zsGjRDqBPmuqAVV65k7e3Gb<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/d06045fe-b91e-4346-9952-bef3ba377f6d" /><br>
@@ -343,7 +343,7 @@ and running it:<br>
 <img width="429" height="531" alt="image" src="https://github.com/user-attachments/assets/83de0669-bb9c-444a-bc83-55d0676a679a" /><br>
 Gave me this beautiful triangle and the password!<br>
 ### Level 17:<br>{: #level-17 }
-"Surf the web"<br>
+"Life is like a box of chocolates"<br>
 username: natas17<br>
 password: KLdAM3VZux8o6TbkbhuaG5KtYjI77tfx<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/f0d6ea24-66a8-4037-ac22-3c6dc179c15e" /><br>
@@ -363,7 +363,7 @@ and when i ran it (it worked better in the cmd):<br>
 <img width="307" height="78" alt="image" src="https://github.com/user-attachments/assets/ca414fa7-1c33-4beb-9610-2d4a0e573022" /><br>
 I got the password to natas18!<br>
 ### Level 18:<br>{: #level-18 }
-"Surf the web"<br>
+"Good things come to those who wait"<br>
 username: natas18<br>
 password: fDGn2A6Gsc0BUp3bZw0RNXpg0PZt40op<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/5795abf2-28e9-42d1-aa7e-74fe760c532c" /><br>
@@ -386,7 +386,7 @@ now all i have to do is send this message:<br>
 and we got it!<br>
 <img width="644" height="223" alt="image" src="https://github.com/user-attachments/assets/2dd4c20d-0bea-48bd-9c19-c72684e60421" /><br>
 ### Level 19:<br>{: #level-19 }
-"Surf the web"<br>
+"Wax on, wax off"<br>
 username: natas19<br>
 password: qvwtMqAcVSBlf7HE3sw9pljhqqPF9MMT<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/464cce08-b6d1-4071-b977-a48660e54f32" /><br>
@@ -414,7 +414,7 @@ and send the request:<br>
 and i got it!<br>
 <img width="644" height="361" alt="image" src="https://github.com/user-attachments/assets/ab70edab-6e36-4b9b-9d6a-2614ab8f6d10" /><br>
 ### Level 20:<br>{: #level-20 }
-"Surf the web"<br>
+"You’re a wizard, Harry"<br>
 username: natas20<br>
 password: slOKYGsjlJhaqKliGvrgWAzln0JyrWao<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/ee362d32-2e17-4884-8163-bd98580bd381" /><br>
@@ -449,7 +449,7 @@ so course I refreshed the page and change the sid to "admin" again:<br>
 And it workedddd!!!!<br>
 <img width="690" height="309" alt="image" src="https://github.com/user-attachments/assets/6fefd235-9847-4292-bf2e-c12222bf4801" /><br>
 ### Level 21:<br>{: #level-21 }
-"Surf the web"<br>
+"With great power comes great responsibility."<br>
 username: natas21<br>
 password: 7meHZ1l2zPoK2v1qfTUxq4Ydfja4UlmU<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/88f8f059-b07f-4565-97b5-8df94f3daaea" /><br>
@@ -476,7 +476,7 @@ now I refreshed the first site and choose the "admin" session:<br>
 yesss it worked:<br>
 <img width="638" height="290" alt="image" src="https://github.com/user-attachments/assets/a957ee38-78cd-4f46-ad6a-1ca326bdb1c0" /><br>
 ### Level 22:<br>{: #level-22 }
-"Surf the web"<br>
+"May the Force be with you"<br>
 username: natas22<br>
 password: 964laB0r7TuDqJj5b3HFtwsQoc0GhjBF<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/e0fae498-5524-4f2d-8772-d1505d65931a" /><br>
@@ -495,7 +495,7 @@ but luckily the burp suit saves the http responses history and if we look at it 
 <img width="1050" height="505" alt="image" src="https://github.com/user-attachments/assets/198403e9-b6ce-4336-a837-dd077930a224" /><br>
 A response with the credentials to natas23 !!!<br>
 ### Level 23:<br>{: #level-23 }
-"Surf the web"<br>
+"Just do it"<br>
 username: natas23<br>
 password: CH1OBxJy8uAxMM15Nx6VXSMwcJbBbnS5<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/b6436ef2-2738-4d78-8055-34d1f4ff5dbb" /><br>
@@ -522,7 +522,7 @@ it worked!!!<br>
 <img width="632" height="279" alt="image" src="https://github.com/user-attachments/assets/81f8f47c-aa23-4bf3-8b85-3d98095cfde2" /><br>
 probably some kind of weird handling of str compared to int by php🤷‍♂️<br>
 ### Level 24:<br>{: #level-24 }
-"Surf the web"<br>
+"Jingle bells, jingle bells, Jingle all the way!"<br>
 username: natas24<br>
 password: shlL4BvOtawNCd81dwdKRHFzmTEjYYQX<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/e4709c9a-b731-42f8-b152-cd5e7f6dd2a8" /><br>
@@ -540,7 +540,7 @@ lets try:<br>
 <img width="654" height="340" alt="image" src="https://github.com/user-attachments/assets/a5e2b641-8d21-4cfb-a5f8-b470a9f52356" /><br>
 fun!<br>
 ### Level 25:<br>{: #level-25 }
-"I aint reading all that"<br>
+"What doesn't kill you makes you stronger"<br>
 username: natas25<br>
 password: UJEF5OAHF1eW3lqkpdCDM7ow4syzh4oo<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/d92804a0-95ee-42ee-b41e-d1f28de57852" />
@@ -584,7 +584,7 @@ all we need to do now is read the "/etc/natas_webpass/natas26" file and find the
 <img width="1100" height="740" alt="image" src="https://github.com/user-attachments/assets/b5eddaa4-dcdc-481f-9454-9011628e255a" /><br>
 yesssss!<br>
 ### Level 26:<br>{: #level-26 }
-"I aint reading all that"<br>
+"veni vidi vici"<br>
 username: natas26<br>
 password: 3CApdpjqI4UYPxY8mHQWUdFPGH9BoUTT<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/e45685e7-aaa8-45a1-8972-e643165ebea1" />
@@ -635,7 +635,7 @@ now we have webshell:<br>
 let's run: "cat /etc/natas_webpass/natas27"<br>
 <img width="1039" height="312" alt="image" src="https://github.com/user-attachments/assets/d34f7b2f-e932-458b-8540-7fddbf3fcbfe" /><br>
 ### Level 27:<br>{: #level-27 }
-"I aint reading all that"<br>
+"Livin’ la vida loca"<br>
 username: natas27<br>
 password: mj2mBEPWycXTTg5BXYT7UPXgXHx5hjvV<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/3e22d101-6a2d-4ef9-9352-3413ab51df62" />
