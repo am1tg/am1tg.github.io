@@ -540,7 +540,7 @@ lets try:<br>
 <img width="654" height="340" alt="image" src="https://github.com/user-attachments/assets/a5e2b641-8d21-4cfb-a5f8-b470a9f52356" /><br>
 fun!<br>
 ### Level 25:<br>{: #level-25 }
-"What doesn't kill you makes you stronger"<br>
+"I ain't reading all that"<br>
 username: natas25<br>
 password: UJEF5OAHF1eW3lqkpdCDM7ow4syzh4oo<br>
 <img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/d92804a0-95ee-42ee-b41e-d1f28de57852" />
