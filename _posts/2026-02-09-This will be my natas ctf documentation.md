@@ -431,9 +431,10 @@ so i started looking more at the source code wand found a problem in the "myread
 we can see here that the myread functions reads the session file and parses the data back to keys by:<br>
 1. splitting the data to array based on new lines ("\n")<br>
 2. splitting each value in the array to key and value based on space (" ")<br>
-and we can see in the my write function:<br>
+We can see in the my write function:<br>
 <img width="899" height="373" alt="image" src="https://github.com/user-attachments/assets/4524fe85-c9cb-4c70-a67f-2930c98e560c" /><br>
-that it will basically write whatever we put in "name" key to the file<br>
+It will basically write whatever we put in "name" key to the file<br>
+
 So I started by typing in the text box:<br>
 <img width="690" height="265" alt="image" src="https://github.com/user-attachments/assets/0c7d7604-f43c-4509-9812-76c8b550cc8b" /><br>
 and the refreshing the page but it didn't work 😒.<br>
