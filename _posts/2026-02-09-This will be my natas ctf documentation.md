@@ -429,8 +429,8 @@ after many tries a never found any similarities between sids or any piece of kno
 so i started looking more at the source code wand found a problem in the "myread" and "mywrite" functions:<br>
 <img width="862" height="373" alt="image" src="https://github.com/user-attachments/assets/2518adc1-a9a3-4545-beb3-6d16a1b1a8a0" /><br>
 we can see here that the myread functions reads the session file and parses the data back to keys by:<br>
- 1. splitting the data to array based on new lines ("\n")<br>
- 2. splitting each value in the array to key and value based on space (" ")<br>
+1. splitting the data to array based on new lines ("\n")<br>
+2. splitting each value in the array to key and value based on space (" ")<br>
 and we can see in the my write function:<br>
 <img width="899" height="373" alt="image" src="https://github.com/user-attachments/assets/4524fe85-c9cb-4c70-a67f-2930c98e560c" /><br>
 that it will basically write whatever we put in "name" key to the file<br>
