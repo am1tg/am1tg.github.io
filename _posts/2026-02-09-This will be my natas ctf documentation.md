@@ -28,6 +28,7 @@ let's do a ctf together<br>
 - [Level 25](#level-25)
 - [Level 26](#level-26)
 - [Level 27](#level-27)
+- [Level 28](#level-28)
 
 ### Level 0:<br>{: #level-0 }
 "we are all starting somewhere"<br>
