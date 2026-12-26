@@ -662,8 +662,9 @@ time to play around!<br>
 so no matter what I write the user first gets created<br>
 <img width="559" height="196" alt="image" src="https://github.com/user-attachments/assets/d313a921-ec6d-4e10-8f4b-7aefe726f179" /><br>
 <img width="555" height="141" alt="image" src="https://github.com/user-attachments/assets/c8ec81c5-bbff-495c-afbc-d13d41a5173b" /><br>
-And the second time it I try to login it prints the all the data relates to the user<br>
+And the second time I try to login it prints the all the data relates to the user<br>
 * we can see the query in the dumpData() function<br>
+
 <img width="407" height="254" alt="image" src="https://github.com/user-attachments/assets/9f8262c0-e8fd-4ffe-bc85-21653f536ac8" /><br>
 And also in the site:<br>
 <img width="565" height="181" alt="image" src="https://github.com/user-attachments/assets/4186ce70-4307-477c-961f-27a95d8243df" /><br>
