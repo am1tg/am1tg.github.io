@@ -645,23 +645,66 @@ password: mj2mBEPWycXTTg5BXYT7UPXgXHx5hjvV<br>
         <img width="1007" height="928" alt="image" src="https://github.com/user-attachments/assets/dc28f2ae-d2c1-4c9b-b8e4-34f01dc05007" />
         <img width="1006" height="914" alt="image" src="https://github.com/user-attachments/assets/e8165116-f52d-44e7-ad23-bfc22ab3a532" />
 </details>
-First there are a couple of commands that I see being used here that I don't know:
-1. mysqli_real_escape_string() -> <https://www.php.net/manual/en/mysqli.real-escape-string.php>
-  From the php site i understand that in supposed to "produce an escaped SQL string".
-  Basically changes the string so characters like  `\n, \r, \, ', ",NULL` won't cause problems in queries
-2. trim() -> <https://www.php.net/trim>
-  Based on the php manual page it "Strip whitespace (or other characters) from the beginning and end of a string"
-  pretty straight forward
+First there are a couple of commands that I see being used here that I don't know:<br>
+1. mysqli_real_escape_string() -> <https://www.php.net/manual/en/mysqli.real-escape-string.php><br>
+  From the php site i understand that in supposed to "produce an escaped SQL string".<br>
+  Basically changes the string so characters like  `\n, \r, \, ', ",NULL` won't cause problems in queries<br>
+2. trim() -> <https://www.php.net/trim><br>
+  Based on the php manual page it "Strip whitespace (or other characters) from the beginning and end of a string"<br>
+  pretty straight forward<br>
+3. htmlentities() -> <https://www.php.net/manual/en/function.htmlentities.php><br>
+  This is used when the source code "echo" the username.<br>
+  The manual says that it "Convert all applicable characters to HTML entities"<br>
+  This supposes to block us from uploading some kind of webshell as the username and abusing it :(<br>
 
-time to play around!
-so no matter what I write the user first gets created
-<img width="559" height="196" alt="image" src="https://github.com/user-attachments/assets/d313a921-ec6d-4e10-8f4b-7aefe726f179" />
-<img width="555" height="141" alt="image" src="https://github.com/user-attachments/assets/c8ec81c5-bbff-495c-afbc-d13d41a5173b" />
-And the second time it I try to login it prints the all the data relates to the user
-* we can see the query in the dumpData() function
-<img width="407" height="254" alt="image" src="https://github.com/user-attachments/assets/9f8262c0-e8fd-4ffe-bc85-21653f536ac8" />
-And also in the site:
-<img width="565" height="181" alt="image" src="https://github.com/user-attachments/assets/4186ce70-4307-477c-961f-27a95d8243df" />
+time to play around!<br>
+so no matter what I write the user first gets created<br>
+<img width="559" height="196" alt="image" src="https://github.com/user-attachments/assets/d313a921-ec6d-4e10-8f4b-7aefe726f179" /><br>
+<img width="555" height="141" alt="image" src="https://github.com/user-attachments/assets/c8ec81c5-bbff-495c-afbc-d13d41a5173b" /><br>
+And the second time it I try to login it prints the all the data relates to the user<br>
+* we can see the query in the dumpData() function<br>
+<img width="407" height="254" alt="image" src="https://github.com/user-attachments/assets/9f8262c0-e8fd-4ffe-bc85-21653f536ac8" /><br>
+And also in the site:<br>
+<img width="565" height="181" alt="image" src="https://github.com/user-attachments/assets/4186ce70-4307-477c-961f-27a95d8243df" /><br>
+I see that user "natas28" already exists in the database:<br>
+<img width="562" height="141" alt="image" src="https://github.com/user-attachments/assets/dd1c6a08-6b42-42f9-91b1-b79d35c7945b" /><br>
+I need his password!<br>
+I stumbled across this stackoverflow question -> <https://stackoverflow.com/questions/3668996/trailing-whitespace-in-varchar-needs-to-be-considered-in-comparison><br>
+In which the guy said this:<br>
+<img width="643" height="147" alt="image" src="https://github.com/user-attachments/assets/fe482f23-536a-4d56-a6da-493800731e6b" /><br>
+That means that I don't know the password to the user "natas28" but if I can create a user with the username "natas28   " while dumping his credetials:<br>
+<img width="488" height="247" alt="image" src="https://github.com/user-attachments/assets/cf022013-75e5-40ca-b542-856537612d05" /><br>
+we will also dump the original natas28 user's credentials<br>
+but there is a problem, the trim function is here to stop me from creating usernames with spaces as the trailing of the string :(<br>
+<img width="296" height="92" alt="image" src="https://github.com/user-attachments/assets/adfc57c7-9610-4e72-a19e-ae320da5b270" /><br>
+So while reading in the manual page of trim() I found the list of characters it removes:<br>
+<img width="491" height="343" alt="image" src="https://github.com/user-attachments/assets/46d1c746-9c41-4ae3-98c1-0137e1d5a5b0" /><br>
+The idea is if I would be able to find a character that is also removed while comparing the usernames and the trim() doesn't remove it<br>
+We will pass the `$usr != trim($usr)` check and can continue with our plan<br>
+So i found it! the perfect most useful thing on the keyboard! CTRL+Z!<br>
+With a url encoding of "%1A" and "%20" being the encoding of the "space" let's cook our username:<br>
+<img width="781" height="196" alt="image" src="https://github.com/user-attachments/assets/ef8e16ba-7105-48cd-a14e-4bcdafaaa70a" /><br>
+now we put it in our request using burp suit:<br>
+<img width="1255" height="248" alt="image" src="https://github.com/user-attachments/assets/49d12a75-e09d-47c3-a82f-b8f6eb05ba67" /><br>
+and we get the message that our user was created<br>
+<img width="578" height="150" alt="image" src="https://github.com/user-attachments/assets/586db3a9-f5de-4580-ade2-3a8a1d857b7f" /><br>
+now we must remember that we want the regular natas28 user not the user we created so now we will send the username "natas28%20%20%20" (without the CTRL+Z encoding)<br>
+That's because we need to remember that the rule of `"natas28" = "natas28   "` works when the trailing is spaces!<br>
+And why does it logs me in without the CTRL+Z encoding?<br>
+my best guess is that like `"natas28" = "natas28   "` then also `"natas28   " = "natas28   <CTRL+Z encoding>"`<br>
+I couldn't find a reason for it online but it was a lucky guess for me to try and it worked so why not🙃 <br>
+<img width="1050" height="215" alt="image" src="https://github.com/user-attachments/assets/1de4cf18-badd-4de6-a634-6d62ded9bc58" /><br>
+now the dumpData() gets confused as we predicted and:<br>
+<img width="562" height="191" alt="image" src="https://github.com/user-attachments/assets/05f92406-f082-4b07-abda-26998c9a77d7" /><br>
+We got the password!<br>
+### Level 28:<br>{: #level-28 }
+"Livin’ la vida loca"<br>
+username: natas28<br>
+password: Hy5wZLfVml7jnGmuvfbilRTUUkk29Dv3<br>
+<img width="1100" height="520" alt="image" src="https://github.com/user-attachments/assets/1971da09-0f86-4eba-b16a-6c20391bfda5" />
+No source code???
+
+
 
 
 
