@@ -645,7 +645,23 @@ password: mj2mBEPWycXTTg5BXYT7UPXgXHx5hjvV<br>
         <img width="1007" height="928" alt="image" src="https://github.com/user-attachments/assets/dc28f2ae-d2c1-4c9b-b8e4-34f01dc05007" />
         <img width="1006" height="914" alt="image" src="https://github.com/user-attachments/assets/e8165116-f52d-44e7-ad23-bfc22ab3a532" />
 </details>
+First there are a couple of commands that I see being used here that I don't know:
+1. mysqli_real_escape_string() -> <https://www.php.net/manual/en/mysqli.real-escape-string.php>
+  From the php site i understand that in supposed to "produce an escaped SQL string".
+  Basically changes the string so characters like  `\n, \r, \, ', ",NULL` won't cause problems in queries
+2. trim() -> <https://www.php.net/trim>
+  Based on the php manual page it "Strip whitespace (or other characters) from the beginning and end of a string"
+  pretty straight forward
 
+time to play around!
+so no matter what I write the user first gets created
+<img width="559" height="196" alt="image" src="https://github.com/user-attachments/assets/d313a921-ec6d-4e10-8f4b-7aefe726f179" />
+<img width="555" height="141" alt="image" src="https://github.com/user-attachments/assets/c8ec81c5-bbff-495c-afbc-d13d41a5173b" />
+And the second time it I try to login it prints the all the data relates to the user
+* we can see the query in the dumpData() function
+<img width="407" height="254" alt="image" src="https://github.com/user-attachments/assets/9f8262c0-e8fd-4ffe-bc85-21653f536ac8" />
+And also in the site:
+<img width="565" height="181" alt="image" src="https://github.com/user-attachments/assets/4186ce70-4307-477c-961f-27a95d8243df" />
 
 
 
